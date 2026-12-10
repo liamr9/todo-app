@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do App</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <main class="app">
+      <h1>My To-Do List</h1>
+
+      <!-- The input box and button. JavaScript finds these using their id.
+           An id is like a name tag: it must be unique on the page. -->
+      <div class="add-row">
+        <input id="task-input" type="text" placeholder="What needs doing?">
+        <button id="add-button">Enter</button>
+      </div>
+
+      <!-- An EMPTY list. JavaScript will fill it with tasks. -->
+      <ul id="task-list"></ul>
+    </main>
+
+    <!-- Load the JavaScript LAST, after the page content exists,
+         so the script can find the elements above. -->
+    <script src="script.js"></script>
+  </body>
+</html>

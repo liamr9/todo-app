@@ -1,0 +1,98 @@
+body {
+  font-family: -apple-system, Helvetica, Arial, sans-serif;
+  background-color: #F6E3FF;
+  color: #222222;
+  display: flex;            /* flexbox: a way to arrange things... */
+  justify-content: center;  /* ...here, centring the app horizontally */
+  padding: 60px 20px;
+}
+
+/* the white card the whole app sits in */
+.app {
+  background-color: white;
+  width: 100%;
+  max-width: 420px;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08); /* soft shadow under the card */
+}
+
+h1 {
+  margin-top: 0;
+}
+
+/* the row holding the input box and the button side by side */
+.add-row {
+  display: flex;
+  gap: 10px;          /* space between the input and the button */
+  margin-bottom: 20px;
+}
+
+input {
+  flex: 1;            /* "take up all the leftover space" */
+  padding: 10px;
+  font-size: 1rem;
+  border: 2px solid #dddddd;
+  border-radius: 8px;
+}
+
+button {
+  padding: 10px 18px;
+  font-size: 1rem;
+  background-color: #8027F5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;    /* show the "hand" cursor on hover */
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+/* the list of tasks */
+ul {
+  list-style: none;   /* remove the bullet points */
+  padding: 0;
+}
+
+li {
+  padding: 12px;
+  border-bottom: 1px solid #eeeeee;
+}
+
+/* ===========================================================
+   Added in Stage 2: ticking off and deleting
+   =========================================================== */
+
+/* put the task text on the left and the ✕ on the right */
+li {
+  display: flex;
+  justify-content: space-between; /* push the two parts to opposite ends */
+  align-items: center;            /* line them up vertically */
+}
+
+/* the task text: show it's clickable */
+li span {
+  cursor: pointer;
+  flex: 1;
+}
+
+/* a task with the class "done": grey with a line through it.
+   JavaScript adds and removes this class when you click. */
+li.done span {
+  text-decoration: line-through;
+  color: #18d712;
+}
+
+/* the small ✕ delete button: overrides the big purple button style */
+.delete-button {
+  background-color: transparent;
+  color: #cc3333;
+  padding: 4px 10px;
+  font-size: 1rem;
+}
+
+.delete-button:hover {
+  background-color: #ffeeee;
+}
